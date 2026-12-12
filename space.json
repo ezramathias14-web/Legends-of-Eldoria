@@ -1,0 +1,8 @@
+{
+  "description": "Legends of Eldoria: The Forgotten Prophecy, a web-based Dungeons & Dragons style text RPG in Indonesian with single player and multiplayer room modes, a Dungeon Master engine, character creator, dice system, turn-based combat, seven open-world regions, quests, NPCs, inventory, and campaign saving.",
+  "entry": "client/dist/index.html",
+  "name": "Legends of Eldoria",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "legends-of-eldoria"
+}
